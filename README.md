@@ -29,15 +29,12 @@ Construyo y despliego aplicaciones **web y móviles de extremo a extremo** en **
   Plataforma SaaS modular en monorepo (**Turborepo, NestJS, PostgreSQL, Docker**) con endurecimiento de seguridad **OWASP ASVS L2/L3** (2FA/TOTP, AES-GCM, rate-limiting, Helmet, refresh tokens rotatorios y bitácora *chain-hash*).
 * **RegulaMedic & LeifGo** *(2025 – 2026 · Repos privados)*  
   Plataforma de cumplimiento regulatorio **COFEPRIS** (**Next.js, Prisma, PostgreSQL, Stripe, Firebase, Google Cloud IA**) y arquitectura end-to-end para app de reparto multi-ciudad (**NestJS, Expo/React Native con GPS en segundo plano**).
-* **[Llenado Kobo Tools](https://github.com/vampirigol/Registro-Brigadas-Kobo)** *(2025 – 2026 · Repo público)*  
-  Herramienta contenerizada en **Python, Playwright y Docker** para automatizar la carga masiva de registros desde Excel hacia formularios web KoboToolbox/Enketo.
 
 ### Otros proyectos
 
 * **[Academia PromediArte](http://promediarte.mx/)** *(Repo privado)* — Plataforma educativa y sitio oficial con portales para alumnos, maestros y administración (**Next.js, Prisma, Tailwind CSS, Zod**).
 * **Módulo de Nutrición Clínica** *(Repo privado)* — Especialidad nutricional integrada al ecosistema de Clínicas Adventistas (**TypeScript**).
 * **Manos que Sanan — Accesibilidad LSM** *(Repo privado)* — Herramientas de accesibilidad en Lengua de Señas Mexicana para teleconsulta médica (**Python, FastAPI, React PWA**).
-* **[Camporee UMN 2026](https://github.com/vampirigol/Camporee-UMN-2026)** *(Repo público)* — Registro web de pacientes para evento masivo.
 
 ---
 
