@@ -34,7 +34,7 @@ Construyo y despliego aplicaciones **web y móviles de extremo a extremo** en **
 
 ### Otros proyectos
 
-* **Academia PromediArte** *(Repo privado)* — Plataforma educativa y sitio oficial con portales para alumnos, maestros y administración (**Next.js, Prisma, Tailwind CSS, Zod**).
+* **[Academia PromediArte](http://promediarte.mx/)** *(Repo privado)* — Plataforma educativa y sitio oficial con portales para alumnos, maestros y administración (**Next.js, Prisma, Tailwind CSS, Zod**).
 * **Módulo de Nutrición Clínica** *(Repo privado)* — Especialidad nutricional integrada al ecosistema de Clínicas Adventistas (**TypeScript**).
 * **Manos que Sanan — Accesibilidad LSM** *(Repo privado)* — Herramientas de accesibilidad en Lengua de Señas Mexicana para teleconsulta médica (**Python, FastAPI, React PWA**).
 * **[Camporee UMN 2026](https://github.com/vampirigol/Camporee-UMN-2026)** *(Repo público)* — Registro web de pacientes para evento masivo.
