@@ -9,11 +9,11 @@ Construyo y despliego aplicaciones **web y móviles de extremo a extremo** en **
 
 ## Apps publicadas en producción
 
-| Producto | Plataforma | Descripción |
+| Producto | Web / Tiendas | Descripción |
 |---|---|---|
-| **Clínica Adventista Online** *(Paciente)* | [App Store (iOS)](https://apps.apple.com/mx/app/cl%C3%ADnica-adventista-online/id6787868045) · [Google Play (Android)](https://play.google.com/store/apps/details?id=online.clinicaadventista.app) | Telemedicina, agenda de citas, pagos en línea (Openpay: 3DS, SPEI, PayNet), videoconsulta (Zoom Video SDK), historial clínico y soporte multi-idioma (ES/EN/FR). |
+| **Clínica Adventista Online** *(Paciente)* | [Web](https://www.clinicaadventista.online/) · [App Store (iOS)](https://apps.apple.com/mx/app/cl%C3%ADnica-adventista-online/id6787868045) · [Google Play (Android)](https://play.google.com/store/apps/details?id=online.clinicaadventista.app) | Telemedicina, agenda de citas, pagos en línea (Openpay: 3DS, SPEI, PayNet), videoconsulta (Zoom Video SDK), historial clínico y soporte multi-idioma (ES/EN/FR). |
 | **Clínicas Adventistas** *(Staff)* | [Google Play (Android)](https://play.google.com/store/apps/details?id=com.clinicasadventistas.staff) | Aplicación móvil operativa para personal médico y clínico del ecosistema de clínicas. |
-| **PragmalTask** | [App Store (iOS)](https://apps.apple.com/us/app/pragmaltask/id6827763950) | Gestión institucional multi-nivel: organigrama, OKRs, proyectos, tareas, aprobaciones, presupuesto, wiki y tickets. |
+| **PragmalTask** | [Web](https://pragmaltask.mx/) · [App Store (iOS)](https://apps.apple.com/us/app/pragmaltask/id6827763950) | Gestión institucional multi-nivel: organigrama, OKRs, proyectos, tareas, aprobaciones, presupuesto, wiki y tickets. |
 
 > *El código fuente de estos productos es privado/propietario. Los enlaces anteriores permiten verificar las aplicaciones publicadas en producción.*
 
@@ -31,6 +31,13 @@ Construyo y despliego aplicaciones **web y móviles de extremo a extremo** en **
   Plataforma de cumplimiento regulatorio **COFEPRIS** (**Next.js, Prisma, PostgreSQL, Stripe, Firebase, Google Cloud IA**) y arquitectura end-to-end para app de reparto multi-ciudad (**NestJS, Expo/React Native con GPS en segundo plano**).
 * **[Llenado Kobo Tools](https://github.com/vampirigol/Registro-Brigadas-Kobo)** *(2025 – 2026 · Repo público)*  
   Herramienta contenerizada en **Python, Playwright y Docker** para automatizar la carga masiva de registros desde Excel hacia formularios web KoboToolbox/Enketo.
+
+### Otros proyectos
+
+* **Academia PromediArte** *(Repo privado)* — Plataforma educativa y sitio oficial con portales para alumnos, maestros y administración (**Next.js, Prisma, Tailwind CSS, Zod**).
+* **Módulo de Nutrición Clínica** *(Repo privado)* — Especialidad nutricional integrada al ecosistema de Clínicas Adventistas (**TypeScript**).
+* **Manos que Sanan — Accesibilidad LSM** *(Repo privado)* — Herramientas de accesibilidad en Lengua de Señas Mexicana para teleconsulta médica (**Python, FastAPI, React PWA**).
+* **[Camporee UMN 2026](https://github.com/vampirigol/Camporee-UMN-2026)** *(Repo público)* — Registro web de pacientes para evento masivo.
 
 ---
 
